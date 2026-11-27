@@ -1,8 +1,41 @@
-# React + Vite
+# Phone Client
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React front-end for browsing phones and viewing phone details, built with React, Vite, and React Router.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React 18, Vite 5
+- React Router 6
+- localforage, match-sorter, sort-by
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+npm run preview
+```
+
+Lint:
+
+```bash
+npm run lint
+```
+
+## Structure
+
+- `src/main.jsx` — app entry point
+- `src/routes/Routes.jsx` — route definitions
+- `src/pages/Root.jsx` — root layout
+- `src/pages/Phones.jsx` — phone list page
+- `src/pages/Phone.jsx` — single phone details page
+
+## Author
+
+Kazi Muntasir Rahman — https://github.com/kaziMuntasirRahman

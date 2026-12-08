@@ -2,6 +2,14 @@
 
 A React front-end for browsing phones and viewing phone details, built with React, Vite, and React Router.
 
+## Features
+
+- Browse all phones on the list page
+- Search phones by name
+- Sort phones by price (low to high / high to low)
+- Empty state when no phones match the search
+- Phone details page with a back link to the full list
+
 ## Tech Stack
 
 - React 18, Vite 5

@@ -8,6 +8,8 @@ A React front-end for browsing phones and viewing phone details, built with Reac
 - Search phones by name
 - Sort phones by price (low to high / high to low)
 - Empty state when no phones match the search
+- Add phones to favorites from the list or details page; favorites are saved in `localStorage` and survive reload
+- Favorites-only filter and favorites count on the list page
 - Phone details page with a back link to the full list
 
 ## Tech Stack

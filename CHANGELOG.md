@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13
+
+- Phone list (`src/pages/Phones.jsx`): added favorites saved in `localStorage` (`phone-client:favorite-ids`), a favorites count, a "Favorites only" filter, and an empty state when no favorites match.
+- Phone details (`src/pages/Phone.jsx`): added the same favorite toggle, sharing the saved favorites with the list page.
+
 ## 2026-12-08
 
 - Phone list (`src/pages/Phones.jsx`): added search by name, price sort (low to high / high to low), an empty state when nothing matches, and alt text on phone images.
